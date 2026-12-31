@@ -33,7 +33,7 @@ An interactive urban-systems research workbench that combines public geographic 
 
 **Focus:** TypeScript, React, Vite, geospatial data, graph algorithms, GTFS, simulation, data validation.
 
-[Source code](https://github.com/SamiBouakline/Nexus) · [Live application](https://nexus-sami-9157.vercel.app)
+[Source code](https://github.com/SamiBouakline/Nexus) · [Live application](https://nexus-sami-9157.vercel.app) · [Architecture](https://github.com/SamiBouakline/Nexus/blob/main/docs/ARCHITECTURE.md)
 
 _NEXUS distinguishes mapped observations and imported measurements from synthetic simulations and proxy indicators; its simulations are exploratory, not calibrated real-world forecasts._
 
@@ -45,7 +45,7 @@ A team-built hackathon project that explores connections between community conce
 
 **Focus:** JavaScript, machine learning, text classification, explainable workflows, evidence synthesis.
 
-[Source code](https://github.com/SamiBouakline/Butterfly-Effect) · [Live application](https://butterfly-effect-beige.vercel.app)
+[Source code](https://github.com/SamiBouakline/Butterfly-Effect) · [Live application](https://butterfly-effect-beige.vercel.app) · [Architecture](https://github.com/SamiBouakline/Butterfly-Effect/blob/main/ARCHITECTURE.md)
 
 _The classifier's published evaluation uses a small, fictional, hand-labelled dataset. Those results are not evidence of real-world generalization._
 
@@ -55,7 +55,7 @@ A collaborative workspace for small teams to organize projects, assign tasks, tr
 
 **Focus:** Next.js, TypeScript, Supabase, PostgreSQL, authentication, row-level security, Realtime.
 
-[Source code](https://github.com/SamiBouakline/BuildTogether) · [Live application](https://build-together-seven.vercel.app)
+[Source code](https://github.com/SamiBouakline/BuildTogether) · [Live application](https://build-together-seven.vercel.app) · [Architecture](https://github.com/SamiBouakline/BuildTogether/blob/main/ARCHITECTURE.md)
 
 ### [StudyMate AI](https://github.com/SamiBouakline/studymate-ai)
 
@@ -63,7 +63,7 @@ An AI-powered study application with learning, step-by-step problem solving, qui
 
 **Focus:** Next.js, TypeScript, React, Groq API, streaming APIs, KaTeX, testing.
 
-[Source code](https://github.com/SamiBouakline/studymate-ai) · [Live application](https://studymateai-psi.vercel.app)
+[Source code](https://github.com/SamiBouakline/studymate-ai) · [Live application](https://studymateai-psi.vercel.app) · [Architecture](https://github.com/SamiBouakline/studymate-ai/blob/main/ARCHITECTURE.md)
 
 ## Technologies
 
