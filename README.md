@@ -45,7 +45,7 @@ A team-built hackathon project that explores connections between community conce
 
 **Focus:** JavaScript, machine learning, text classification, explainable workflows, evidence synthesis.
 
-[Source code](https://github.com/SamiBouakline/Butterfly-Effect)
+[Source code](https://github.com/SamiBouakline/Butterfly-Effect) · [Live application](https://butterfly-effect-beige.vercel.app)
 
 _The classifier's published evaluation uses a small, fictional, hand-labelled dataset. Those results are not evidence of real-world generalization._
 
@@ -55,7 +55,7 @@ A collaborative workspace for small teams to organize projects, assign tasks, tr
 
 **Focus:** Next.js, TypeScript, Supabase, PostgreSQL, authentication, row-level security, Realtime.
 
-[Source code](https://github.com/SamiBouakline/BuildTogether)
+[Source code](https://github.com/SamiBouakline/BuildTogether) · [Live application](https://build-together-seven.vercel.app)
 
 ### [StudyMate AI](https://github.com/SamiBouakline/studymate-ai)
 
